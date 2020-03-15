@@ -1,0 +1,3 @@
+- [manim结构及运行](https://github.com/manim-kindergarten/manim_sandbox/wiki/manim%E7%BB%93%E6%9E%84%E5%8F%8A%E8%BF%90%E8%A1%8C)
+- [运行manim的命令](https://github.com/manim-kindergarten/manim_sandbox/wiki/%E8%BF%90%E8%A1%8Cmanim%E7%9A%84%E5%91%BD%E4%BB%A4)
+- [constants常量](https://github.com/manim-kindergarten/manim_sandbox/wiki/constants%E5%B8%B8%E9%87%8F)
