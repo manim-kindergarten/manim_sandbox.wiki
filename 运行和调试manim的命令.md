@@ -40,7 +40,7 @@ python manim.py <code>.py <Scene(s)> <options>
 
 1. 安装好python的官方扩展
 2. 编辑lanuch.json为如下
-```
+```json
 {
     // 使用 IntelliSense 了解相关属性。 
     // 悬停以查看现有属性的描述。
