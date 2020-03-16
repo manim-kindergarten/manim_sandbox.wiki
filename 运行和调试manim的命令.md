@@ -36,7 +36,7 @@ python manim.py <code>.py <Scene(s)> <options>
 
 ### 如何使用VSCode的调试功能调试manim
 
-*假设你的VSCode打开的文件夹恰好是manim的官方库clone下来的根目录，即manim.py所在目录。*
+**假设你的VSCode打开的文件夹恰好是manim的官方库clone下来的根目录，即manim.py所在目录。**
 
 1. 安装好python的官方扩展
 2. 编辑lanuch.json为如下
