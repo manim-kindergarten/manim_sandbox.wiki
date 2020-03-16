@@ -2,3 +2,6 @@
 - [运行和调试manim的命令](https://github.com/manim-kindergarten/manim_sandbox/wiki/%E8%BF%90%E8%A1%8C%E5%92%8C%E8%B0%83%E8%AF%95manim%E7%9A%84%E5%91%BD%E4%BB%A4)
 - [constants常量](https://github.com/manim-kindergarten/manim_sandbox/wiki/constants%E5%B8%B8%E9%87%8F)
 - [CONFIG字典](https://github.com/manim-kindergarten/manim_sandbox/wiki/CONFIG%E5%AD%97%E5%85%B8)
+
+
+- [utils实用工具](https://github.com/manim-kindergarten/manim_sandbox/wiki/utils-%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7)
