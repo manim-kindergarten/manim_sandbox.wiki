@@ -1,0 +1,72 @@
+`Mobject`，即Mathematical Object，是所有屏幕上出现的物体的父类
+
+## 子类目录
+
+## `Mobject`类
+位于文件`manimlib/mobject/mobject.py`中
+
+父类为`Container`
+
+### CONFIG中属性
+- **`color`**: 默认颜色(白)
+- **`name`**: 指定物体名称，方便调试时使用。若为`None`则默认为类名
+- **`dim`**：维度，默认三维
+- **`target`**：目标物体，默认None
+
+### 方法
+
+- 初始化
+  ----
+  - **`__init__(self, **kwargs)`**\
+    初始化`self.submobjects`, `self.updaters`为空列表\
+    `self.updating_suspended=False`，不暂停update\
+    调用`reset_points()`,`generate_points()`,`init_colors()`方法
+  - **`__str__(self)`**\
+    定义为`self.name`
+  - **`reset_points(self)`**\
+    `self.points`为空
+  - **`init_colors(self)`**\
+    留给子类
+  - **`generate_points(self)`**\
+    留给子类
+
+- 基础操作
+  ----
+  - **`add(self, *mobjects)`**\
+    将mobjects添加到submobjects列表后面
+  - **`add_to_back(self, *mobjects)`**\
+    将mobjects添加到submobjects列表前面
+  - **`remove(self, *mobjects)`**\
+    将mobjects从submobjects列表中删去
+  - **`get_array_attrs(self)`**\
+    获取属性(在这里就是points)
+  - **`digest_mobject_attrs(self)`**\
+    确保作为mobjects的所有属性都包含在submobjects列表中
+  - **`apply_over_attr_arrays(self, func)`**\
+    对所有通过`get_array_attrs()`获取的属性施加func的作用
+
+
+- 显示
+  ----
+  - **`get_image(self, camera=None)`**\
+    通过camera获取图像
+  - **`show(self, camera=None)`**\
+    获取图像后显示出来
+  - **`save_image(self, name=None)`**\
+    获取图像后保存到VIDEO_DIR文件夹中
+  - **`copy(self)`**\
+    复制一份
+  - **`deepcopy(self)`**\
+    深度复制
+  - **`generate_target(self, use_deepcopy=False)`**\
+    将该物体copy一份作为target
+
+- 更新
+  ----
+  - **`update(self, dt=0, recursive=True)`**\
+    对当前物体执行updaters列表中的所有updater
+    - 如果这个updater有参数`dt`，则传入dt
+    - 如果recursive=True，则对submobject也执行update方法
+  - **`get_time_based_updaters(self)`**\
+    获取updaters列表中所有含有参数`dt`的updater
+
