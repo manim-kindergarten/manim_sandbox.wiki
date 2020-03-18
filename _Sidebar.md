@@ -3,5 +3,10 @@
 - [constants常量](https://github.com/manim-kindergarten/manim_sandbox/wiki/constants%E5%B8%B8%E9%87%8F)
 - [CONFIG字典](https://github.com/manim-kindergarten/manim_sandbox/wiki/CONFIG%E5%AD%97%E5%85%B8)
 
+## mobject
+- [mobject 数学物体](https://github.com/manim-kindergarten/manim_sandbox/wiki/mobject-%E6%95%B0%E5%AD%A6%E7%89%A9%E4%BD%93)
+- types
+  - [image_mobject 图片物品](https://github.com/manim-kindergarten/manim_sandbox/wiki/image_mobject-%E5%9B%BE%E7%89%87%E7%89%A9%E5%93%81)
 
+## utils
 - [utils实用工具](https://github.com/manim-kindergarten/manim_sandbox/wiki/utils-%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7)
