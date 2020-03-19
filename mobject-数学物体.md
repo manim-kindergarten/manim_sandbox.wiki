@@ -69,4 +69,10 @@
     - 如果recursive=True，则对submobject也执行update方法
   - **`get_time_based_updaters(self)`**\
     获取updaters列表中所有含有参数`dt`的updater
+  - **`has_time_based_updaters(self)`**\
+    如果updaters列表中所有含有参数`dt`，返回Ture，否则返回False
+  - **`get_updaters(self)`**\
+    返回updaters
+  - **`get_time_based_updaters(self)`**\
+    获取updaters列表中所有含有参数`dt`的updater
 
