@@ -104,4 +104,60 @@
 - 变换
   ----
   - **`apply_to_family(self, func)`**\
-    
+    对self所有submobjects应用func方法
+  - **`shift(self, *vectors)`**\
+    使当前物体沿vectors移动
+  - **`scale(self, scale_factor, **kwargs):`**\
+    - scale_factor：\
+      使当前物体大小变为原来的scale_factor倍
+    - **kwargs：\
+      一个包含about_point和about_edge的字典
+    - example：
+      ```python
+      cir = Circle(radius=1,stroke_width=6)
+      self.add(cir)
+      self.play(cir.scale,3,{"about_point":LEFT})
+      ```
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/scale.gif" width="200">
+  - **`rotate_about_origin(self, angle, axis=OUT, axes=[])`**\
+    使当前物体沿axis轴，ORIGIN点旋转angle度
+    - example：
+      ```python
+      rectg = Rectangle()
+      self.add(rectg)
+      self.play(rectg.rotate_about_origin,PI/3)
+      ```
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/rotate_about_origin.gif" width="200">
+  - **`rotate(self, angle, axis=OUT, **kwargs)`**\
+    - angle：旋转角度
+    - axis：旋转轴
+    - **kwargs：一个包含about_point和about_edge的字典
+    - example：
+      ```python
+      rectg = Rectangle()
+      self.add(rectg)
+      self.play(rectg.rotate,PI/3,{"about_point":LEFT*2})
+      ```
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/rotate.gif" width="200">
+  - **`flip(self, axis=UP, **kwargs)`**\
+    使当前物体沿axis轴翻转，可以在字典中约束about_point和about_edge
+    - example：
+      ```python
+      trig = RegularPolygon(3).scale(2)
+      self.add(trig)
+      self.play(trig.flip)
+      self.play(trig.flip,{"about_point":RIGHT})
+      self.play(trig.flip,{"about_point":RIGHT,"about_edge":RIGHT})
+      ```
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/flip.gif" width="200">
+  - **`stretch(self, factor, dim, **kwargs)`**\
+    使当前物体拉伸factor倍
+    - example：
+      ```python
+      trig = RegularPolygon(3).scale(2)
+      self.add(trig)
+      self.play(trig.stretch,2,0)#dim=0,长拉伸2倍
+      self.play(trig.stretch,2,1)#dim=1,宽拉伸2倍
+      self.play(trig.stretch,2,2)#dim=1,高拉伸2倍,二维物体无效
+      ```
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/stretch.gif" width="200">
