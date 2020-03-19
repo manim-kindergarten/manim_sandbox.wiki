@@ -78,7 +78,7 @@
   - **`add_updater(self, update_function, index=None, call_updater=True)`**\
     对updaters列表
     - 如果index=None或无index参数，在updaters列表中加入update_function
-    - 如果index!=None，在updaters的index位置插入update_function
-   如果call_updater=True或无call_updater参数
+    - 如果index!=None，在updaters的index位置插入update_function\
+    如果call_updater=True或无call_updater参数
     - 对当前物体执行updaters列表中的所有updater
 
