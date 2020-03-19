@@ -76,9 +76,9 @@
   - **`get_family_updaters(self)`**\
     获取submobjects中所有updaters
   - **`add_updater(self, update_function, index=None, call_updater=True)`**\
-    - 如果index=None或无index参数，在updaters列表中加入update_function\
-    - 如果index!=None，在updaters的index位置插入update_function\
-    - 如果call_updater=True或无call_updater参数，对当前物体执行updaters列表中的所有updater\
+    - 如果index=None或无index参数，在updaters列表中加入update_function
+    - 如果index!=None，在updaters的index位置插入update_function
+    - 如果call_updater=True或无call_updater参数，对当前物体执行updaters列表中的所有updater
     - update_function中有无dt参数的区别：
       - self.add(Circle(radius=3).add_updater(update_function=lambda m:m.shift(RIGHT*0.05))).wait(3)\
         <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/add_updater1.gif" width="200">
