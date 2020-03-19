@@ -199,7 +199,7 @@ utils文件夹中含有很多常用的函数
   **这个文件中包含了一些定义的rate_func**  
   rate_func是以[0,1]为定义域的函数，可看作定义物体变换/运动的速率  
   这个文件中的rate_functions图像如下
-![rate_functions](https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/rate_functions.png)
+![rate_functions](https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/wiki/rate_functions.png)
 
 [回到目录](#目录)
 
