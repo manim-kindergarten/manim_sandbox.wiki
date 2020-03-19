@@ -98,4 +98,8 @@
       <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/match_updaters.gif" width="200">
   - **`suspend_updating(self, recursive=True)`**\
     递归赋submobjects的updating_suspended为False
+
 - 变换
+  ----
+  - **`apply_to_family(self, func)`**\
+    
