@@ -88,3 +88,5 @@
     在updaters列表里移除update_function
   - **`clear_updaters(self, recursive=True)`**\
     将updaters列表清空
+  - **`match_updaters(self, mobject)`**\
+    用参数mobject的updaters列表替换self的updaters列表
