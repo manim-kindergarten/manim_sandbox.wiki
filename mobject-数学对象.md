@@ -81,9 +81,9 @@
     - 如果call_updater=True或无call_updater参数，对当前物体执行updaters列表中的所有updater
     - update_function中有无dt参数的区别：
       - `self.add(Circle(radius=3).add_updater(update_function=lambda m:m.shift(RIGHT*0.05))).wait(3)`\
-        <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/add_updater1.gif" width="200">
+        <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/wiki/add_updater1.gif" width="200">
       - `self.add(Circle(radius=3).add_updater(update_function=lambda m,dt:m.shift(RIGHT*0.05))).wait(3)`\
-        <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/add_updater2.gif" width="200">
+        <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/wiki/add_updater2.gif" width="200">
   - **`remove_updater(self, update_function)`**\
     在updaters列表里移除update_function
   - **`clear_updaters(self, recursive=True)`**\
@@ -97,7 +97,7 @@
       self.add(cir,dot)
       self.wait(3)
       ```
-      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/match_updaters.gif" width="200">
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/wiki/match_updaters.gif" width="200">
   - **`suspend_updating(self, recursive=True)`**\
     递归赋submobjects的updating_suspended为False
 
@@ -118,7 +118,7 @@
       self.add(cir)
       self.play(cir.scale,3,{"about_point":LEFT})
       ```
-      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/scale.gif" width="200">
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/wiki/scale.gif" width="200">
   - **`rotate_about_origin(self, angle, axis=OUT, axes=[])`**\
     使当前物体沿axis轴，ORIGIN点旋转angle度
     - example：
@@ -127,7 +127,7 @@
       self.add(rectg)
       self.play(rectg.rotate_about_origin,PI/3)
       ```
-      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/rotate_about_origin.gif" width="200">
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/wiki/rotate_about_origin.gif" width="200">
   - **`rotate(self, angle, axis=OUT, **kwargs)`**\
     - angle：旋转角度
     - axis：旋转轴
@@ -138,7 +138,7 @@
       self.add(rectg)
       self.play(rectg.rotate,PI/3,{"about_point":LEFT*2})
       ```
-      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/rotate.gif" width="200">
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/wiki/rotate.gif" width="200">
   - **`flip(self, axis=UP, **kwargs)`**\
     使当前物体沿axis轴翻转，可以在字典中约束about_point和about_edge
     - example：
@@ -149,7 +149,7 @@
       self.play(trig.flip,{"about_point":RIGHT})
       self.play(trig.flip,{"about_point":RIGHT,"about_edge":RIGHT})
       ```
-      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/flip.gif" width="200">
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/wiki/flip.gif" width="200">
   - **`stretch(self, factor, dim, **kwargs)`**\
     使当前物体拉伸factor倍
     - example：
@@ -160,4 +160,4 @@
       self.play(trig.stretch,2,1)#dim=1,宽拉伸2倍
       self.play(trig.stretch,2,2)#dim=1,高拉伸2倍,二维物体无效
       ```
-      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/stretch.gif" width="200">
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/wiki/stretch.gif" width="200">
