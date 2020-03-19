@@ -90,11 +90,12 @@
     将updaters列表清空
   - **`match_updaters(self, mobject)`**\
     用参数mobject的updaters列表替换self的updaters列表
-    - example：
+    - example：\
       cir = Circle(radius=3).add_updater(update_function=lambda m,dt:m.shift(RIGHT*0.05))\
       dot = Dot().match_updaters(cir)\
       self.add(cir,dot)\
       self.wait(3)\
-
+      <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/match_updaters.gif" width="200">
+      
 
 
