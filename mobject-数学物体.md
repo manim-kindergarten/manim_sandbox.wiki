@@ -81,9 +81,9 @@
     如果call_updater=True或无call_updater参数，对当前物体执行updaters列表中的所有updater
     update_function中有无dt参数的区别：
     - self.add(Circle(radius=3).add_updater(update_function=lambda m:m.shift(RIGHT*0.05))).wait(3)\
-    ![add_updater1](assets/add_updater1.gif)
+    ![image](assets/add_updater1.gif)
     - self.add(Circle(radius=3).add_updater(update_function=lambda m,dt:m.shift(RIGHT*0.05))).wait(3)\
-    ![add_updater2](assets/add_updater2.gif)
+    ![image](assets/add_updater2.gif)
 
 
 
