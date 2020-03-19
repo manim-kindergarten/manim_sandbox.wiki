@@ -75,7 +75,7 @@
     获取updaters列表
   - **`get_family_updaters(self)`**\
     获取submobjects中所有updaters
-  - **`add_updater(self, update_function, index=None, call_updater=True)`**\
+  - **`add_updater(self, update_function, index=None, call_updater=True)`**
     - 如果index=None或无index参数，在updaters列表中加入update_function
     - 如果index!=None，在updaters的index位置插入update_function
     - 如果call_updater=True或无call_updater参数，对当前物体执行updaters列表中的所有updater
@@ -86,3 +86,5 @@
         <img src="https://github.com/manim-kindergarten/manim_sandbox/blob/master/assets/add_updater2.gif" width="200">
   - **`remove_updater(self, update_function)`**\
     在updaters列表里移除update_function
+  - **`clear_updaters(self, recursive=True)`**\
+    将updaters列表清空
