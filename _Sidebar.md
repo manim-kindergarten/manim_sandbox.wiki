@@ -5,6 +5,8 @@
 
 ## mobject
 - [mobject 数学对象](https://github.com/manim-kindergarten/manim_sandbox/wiki/mobject-%E6%95%B0%E5%AD%A6%E5%AF%B9%E8%B1%A1)
+- svg
+  - [text_mobject 文字对象](https://github.com/manim-kindergarten/manim_sandbox/wiki/text_mobject-%E6%96%87%E5%AD%97%E5%AF%B9%E8%B1%A1)
 - types
   - [image_mobject 图片对象](https://github.com/manim-kindergarten/manim_sandbox/wiki/image_mobject-%E5%9B%BE%E7%89%87%E5%AF%B9%E8%B1%A1)
 
