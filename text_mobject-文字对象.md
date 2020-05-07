@@ -24,8 +24,8 @@
   - **`text`**:
     - 接收一个`str`，如`'Hello, world!'`
     - 不支持LaTex语法
-    - 如果只有一行，字符串前后的空格会被忽略
-    - `\t`不支持
+    - 如果只有一行，字符串前后的空格会被忽略(指不会产生长度，但是这些空格会被计算，可以用下标访问)
+    - `\t`默认会被替换为4个空格，可以通过调整tab_width改变这一行为
   - **`color`**:
     - 接收一个`str`，如`'#FFFFFF'`
     - 或者是定义在`constants.py`里的颜色常量，如`BLUE`
@@ -114,10 +114,6 @@
   - 其它:
     - 还有一些从`Mobject`继承来的参数也可以使用
     - 如: `fill_color`、`fill_opacity`、`stroke_color`、`stroke_width`
-    - 并不建议使用`stroke_color`和`stroke_width`
-    - 因为大多数字体生成的`svg path`不是封闭的，使用`stroke`可能会出现显示错误
-    - 如果出现显示错误，请检查`stroke_width`是否为0，如果不为0，请设置为0
-    - 更多有关显示错误的原因，请参考: https://github.com/3b1b/manim/pull/889 
 
 
 - CONFIG中属性
@@ -137,6 +133,7 @@
     - **`t2g`**: 默认为`{}`
     - **`t2s`**: 默认为`{}`
     - **`t2w`**: 默认为`{}`
+    - **`tab_width`**: 默认为`4`
 
 
 - 方法
